@@ -1,7 +1,7 @@
 import sbt._
 
 object AppDependencies {
-  val bootstrapVersion = "10.9.0"
+  val bootstrapVersion = "10.10.0"
 
   val compile = Seq(
     "uk.gov.hmrc"            %% "bootstrap-frontend-play-30" % bootstrapVersion,
